@@ -36,7 +36,11 @@ git clone https://github.com/xumaximus/work-log.git
 cp -r work-log/work-log ~/.config/opencode/skills/
 ```
 
-> 告诉你的 agent：「安装这个技能：https://github.com/xumaximus/work-log」
+告诉你的 agent：
+
+```bash
+安装这个技能：https://github.com/xumaximus/work-log
+```
 
 ## 兼容性
 
